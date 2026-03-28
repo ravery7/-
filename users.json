@@ -1,0 +1,114 @@
+{
+  "569454799708487690": {
+    "money": 10013628997999,
+    "level": 1,
+    "durability": 100,
+    "attackExpiresAt": 0,
+    "lastAttackDate": "2026-03-27",
+    "maruLevel": 1,
+    "maruExp": 51,
+    "maruCooldown": 1774653500688,
+    "bankruptcyCooldown": 1774617326851
+  },
+  "999853068738904125": {
+    "money": 1000000000,
+    "level": 46,
+    "durability": 100,
+    "bankruptcyCooldown": 1774613061756,
+    "attackExpiresAt": 0,
+    "lastAttackDate": "2026-03-20",
+    "maruLevel": 1,
+    "maruExp": 44,
+    "maruCooldown": 1774657354174
+  },
+  "683561225044361258": {
+    "money": 931006000,
+    "level": 35,
+    "durability": 100,
+    "bankruptcyCooldown": 1773348761082
+  },
+  "1319161324156092497": {
+    "money": 0,
+    "level": 1,
+    "durability": 100,
+    "bankruptcyCooldown": 1773331314749
+  },
+  "1234922007481684013": {
+    "money": 0,
+    "level": 1,
+    "durability": 100,
+    "bankruptcyCooldown": 1773331573096
+  },
+  "1468097443231961151": {
+    "money": 0,
+    "level": 1
+  },
+  "1354428830743269456": {
+    "money": 2000000000,
+    "level": 3,
+    "durability": 100,
+    "bankruptcyCooldown": 1773755071110,
+    "attackExpiresAt": 0,
+    "lastAttackDate": "2026-03-17",
+    "maruLevel": 1,
+    "maruExp": 0,
+    "maruCooldown": 1774012693780
+  },
+  "439072499532300288": {
+    "money": 5960645800,
+    "level": 23,
+    "durability": 100,
+    "bankruptcyCooldown": 1773502105786
+  },
+  "1359800839988056166": {
+    "money": 1000000,
+    "level": 1,
+    "durability": 100,
+    "maruLevel": 1,
+    "maruExp": 0,
+    "maruCooldown": 0
+  },
+  "729333850391576676": {
+    "money": 11999998000,
+    "level": 1,
+    "durability": 100,
+    "maruLevel": 1,
+    "maruExp": 0,
+    "maruCooldown": 1774168604578
+  },
+  "818370864151789618": {
+    "money": 1499396770,
+    "level": 17,
+    "durability": 100,
+    "maruLevel": 1,
+    "maruExp": 0,
+    "maruCooldown": 1774104331165
+  },
+  "403609652971175936": {
+    "money": 0,
+    "level": 40,
+    "durability": 100,
+    "maruLevel": 1,
+    "maruExp": 0,
+    "maruCooldown": 1774684927011,
+    "attackExpiresAt": 0,
+    "lastAttackDate": "2026-03-27",
+    "bankruptcyCooldown": 1774684954057
+  },
+  "1223498477418319914": {
+    "money": 0,
+    "level": 1,
+    "durability": 100,
+    "maruLevel": 1,
+    "maruExp": 0,
+    "maruCooldown": 0
+  },
+  "1466974438850429172": {
+    "money": 2001000000,
+    "level": 1,
+    "durability": 100,
+    "maruLevel": 1,
+    "maruExp": 0,
+    "maruCooldown": 1774618245756
+  }
+}
